@@ -1,5 +1,8 @@
 # FoodLens: Recipe Analytics & Machine Learning
 
+**Team project.** My part: the machine learning models (the calorie predictor and the semantic recipe search). Portfolio: [akmeir07.github.io](https://akmeir07.github.io)
+
+
 ## Overview
 > **"What drives people to like and save recipes online?"**
 
@@ -288,7 +291,6 @@ Built using **SentenceTransformer** to understand search *intent*, not just keyw
 
 ---
 
-# Author
+# Team
 
-Akmeiir Amirseit
-
+Team project. Machine learning part (calorie predictor and semantic search): Akmeiir Amirseit.
